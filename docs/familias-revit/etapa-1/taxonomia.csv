@@ -1,0 +1,34 @@
+grupo,categoria_revit,tipo,formato,familia_mestre,prioridade
+MOB,Furniture (Mobiliário),Mesa de jantar,Retangular,MESTRE_MOB_Mesa_Retangular,1
+MOB,Furniture (Mobiliário),Mesa de jantar,Quadrada,MESTRE_MOB_Mesa_Retangular,1
+MOB,Furniture (Mobiliário),Mesa de centro,Retangular,MESTRE_MOB_Mesa_Retangular,1
+MOB,Furniture (Mobiliário),Mesa lateral,Quadrada,MESTRE_MOB_Mesa_Retangular,1
+MOB,Furniture (Mobiliário),Escrivaninha,Retangular,MESTRE_MOB_Mesa_Retangular,1
+MOB,Furniture (Mobiliário),Mesa de jantar,Redonda,,2
+MOB,Furniture (Mobiliário),Cadeira,Com encosto,,2
+MOB,Furniture (Mobiliário),Banqueta,Alta,,2
+MOB,Furniture (Mobiliário),Sofá,Reto,,2
+MOB,Furniture (Mobiliário),Cama,Casal/Queen/King,,2
+MOB,Furniture (Mobiliário),Poltrona,Estofada,,3
+MOB,Furniture (Mobiliário),Aparador,Retangular,,3
+MAR,Casework (Marcenaria),Armário baixo,Portas,MESTRE_MAR_Armario_Modular,1
+MAR,Casework (Marcenaria),Armário aéreo,Portas,MESTRE_MAR_Armario_Modular,1
+MAR,Casework (Marcenaria),Armário alto/torre,Portas,MESTRE_MAR_Armario_Modular,1
+MAR,Casework (Marcenaria),Roupeiro,Portas de abrir,MESTRE_MAR_Armario_Modular,1
+MAR,Casework (Marcenaria),Gaveteiro,Gavetas,,2
+MAR,Casework (Marcenaria),Armário baixo,Gavetas,,2
+MAR,Casework (Marcenaria),Nicho/Prateleira,Aberto,,2
+MAR,Casework (Marcenaria),Bancada,Tampo simples,,2
+MAR,Casework (Marcenaria),Painel ripado,Ripas verticais,,3
+MAR,Casework (Marcenaria),Roupeiro,Portas de correr,,3
+LOU,Plumbing Fixtures (Aparelhos sanitários),Bacia sanitária,Caixa acoplada,MESTRE_LOU_Bacia_Sanitaria,1
+LOU,Plumbing Fixtures (Aparelhos sanitários),Bacia sanitária,Convencional (válvula),MESTRE_LOU_Bacia_Sanitaria,1
+LOU,Plumbing Fixtures (Aparelhos sanitários),Bacia sanitária,Suspensa,MESTRE_LOU_Bacia_Sanitaria,1
+LOU,Plumbing Fixtures (Aparelhos sanitários),Cuba,Apoio retangular,,2
+LOU,Plumbing Fixtures (Aparelhos sanitários),Cuba,Apoio redonda/oval,,2
+LOU,Plumbing Fixtures (Aparelhos sanitários),Cuba,Embutir/sobrepor,,2
+LOU,Plumbing Fixtures (Aparelhos sanitários),Lavatório,Com coluna/semicoluna,,3
+LOU,Plumbing Fixtures (Aparelhos sanitários),Lavatório,Suspenso,,3
+LOU,Plumbing Fixtures (Aparelhos sanitários),Bidê,Convencional,,3
+LOU,Plumbing Fixtures (Aparelhos sanitários),Mictório,Suspenso,,3
+LOU,Plumbing Fixtures (Aparelhos sanitários),Tanque,Com coluna,,3
