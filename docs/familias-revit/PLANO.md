@@ -139,13 +139,14 @@ Os nomes dos parâmetros da ficha são **iguais** aos das famílias-mestre. Hoje
 | Gargalo de uma pessoa (Etapa 5+) | Preço que reflita o tempo; freelancers treinados no manual; automação na Etapa 7 |
 
 ## 9. Próximos passos
-1. Escrever o manual BIM v1 e o checklist.
-2. Montar a planilha de taxonomia v1.
-3. Escolher os 3 primeiros tipos de objeto (os mais frequentes nos meus projetos) e fazer as famílias-mestre.
-4. Montar o prompt da ficha técnica e testar com 5 objetos.
+Grupos prioritários: **mobiliário, marcenaria e louças sanitárias**. Material da Etapa 1 em [`etapa-1/`](etapa-1/):
+
+1. Revisar o [manual BIM v1 e checklist](etapa-1/manual-bim.md).
+2. Revisar a [taxonomia v1](etapa-1/taxonomia.csv).
+3. Construir as [3 famílias-mestre](etapa-1/familias-mestre.md): mesa → bacia sanitária → armário modular.
+4. Testar o [prompt da ficha técnica](etapa-1/prompt-ficha.md) com 5 objetos.
 5. Criar um repositório separado quando chegar a Etapa 3.
 
 ## Perguntas em aberto
 - Unidades: só métrico, ou também imperial?
 - Nome e domínio do produto (só necessário a partir da Etapa 4)?
-- Quais tipos de objeto mais aparecem nos seus projetos hoje?
