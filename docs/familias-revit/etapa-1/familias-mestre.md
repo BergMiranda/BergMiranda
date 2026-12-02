@@ -9,6 +9,7 @@
 ## 1. `MESTRE_MOB_Mesa_Retangular.rfa`
 
 **Cobre:** mesa de jantar retangular/quadrada, mesa de centro, mesa lateral, escrivaninha (4 pés retos).
+**Como fazer no Revit:** [passo a passo](passo-a-passo-mesa.md).
 **Template:** *Metric Furniture.rft* (Mobiliário métrico).
 **Ponto de inserção:** centro da mesa, no piso.
 
